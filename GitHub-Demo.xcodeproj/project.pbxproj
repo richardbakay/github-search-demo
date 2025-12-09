@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3C338EB12EE7F41700CDAC9D /* ReadeMe.md in Resources */ = {isa = PBXBuildFile; fileRef = 3C338EB02EE7F41700CDAC9D /* ReadeMe.md */; };
 		3CAD9F542EE7753100D765B3 /* GitHubNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = 3CAD9F532EE7753100D765B3 /* GitHubNetworking */; };
 /* End PBXBuildFile section */
 
@@ -29,7 +28,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		3C338EB02EE7F41700CDAC9D /* ReadeMe.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ReadeMe.md; sourceTree = "<group>"; };
 		3C4A4B8A2EE760E9000E2B11 /* GitHub-Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "GitHub-Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3C4A4B972EE760EA000E2B11 /* GitHub-DemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "GitHub-DemoTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3C4A4BA12EE760EA000E2B11 /* GitHub-DemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "GitHub-DemoUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -77,7 +75,6 @@
 		3C4A4B812EE760E9000E2B11 = {
 			isa = PBXGroup;
 			children = (
-				3C338EB02EE7F41700CDAC9D /* ReadeMe.md */,
 				3C4A4B8C2EE760E9000E2B11 /* GitHub-Demo */,
 				3C4A4B9A2EE760EA000E2B11 /* GitHub-DemoTests */,
 				3C4A4B8B2EE760E9000E2B11 /* Products */,
@@ -215,7 +212,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3C338EB12EE7F41700CDAC9D /* ReadeMe.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
